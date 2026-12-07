@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="guess.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Number Guessing Game</h1>
+        <p>Guess a number between 1 and 100.</p>
+
+        <p>Clock: <span id="clock"></span></p>
+
+        <label for="guess">Enter your guess:</label>
+        <input type="number" id="guess" min="1" max="100" step="1">
+        <button id="guessButton">Guess</button>
+
+        <p id="feedback">Take a guess to begin.</p>
+        <p>Guesses Left: <span id="remaining">10</span></p>
+
+        <a href="memory.html">Part B - Memory Matching Game</a>
+    </main>
+</body>
+</html>

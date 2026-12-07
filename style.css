@@ -1,0 +1,100 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    color: #333333;
+    text-align: center;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+main {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid #e6a5b8;
+    border-radius: 12px;
+}
+
+h1, h2 {
+    color: #a63d65;
+}
+
+input, button, select {
+    padding: 10px;
+    margin: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #f5b8cc;
+    color: #63243c;
+    border: 1px solid #a63d65;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #eca0ba;
+}
+
+#feedback, #message {
+    font-weight: bold;
+}
+
+a {
+    color: #a63d65;
+}
+
+#gameBoard {
+    margin: 20px auto;
+    border-spacing: 8px;
+    table-layout: fixed;
+    width: 100%;
+    max-width: 500px;
+}
+
+#gameBoard td {
+    padding: 0;
+}
+
+.cardImage {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #e6a5b8;
+    box-sizing: border-box;
+}
+
+#leaderboard {
+    max-width: 300px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    #gameBoard {
+        border-spacing: 4px;
+    }
+}
+
+#gameBoard td.hiddenCard {
+    height: 110px;
+    background-color: #f5b8cc;
+    border: 2px solid #e6a5b8;
+    border-radius: 8px;
+    color: #63243c;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
